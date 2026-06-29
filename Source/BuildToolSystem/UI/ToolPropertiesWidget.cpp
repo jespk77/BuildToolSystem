@@ -18,7 +18,7 @@ void UToolPropertiesEditorWidget::DestroySelectionWidget() {
 	if (!SelectionEditorWidget) return;
 
 	if (ObjectEditorWidgetSlot) ObjectEditorWidgetSlot->SetContent(nullptr);
-	else SelectionEditorWidget->RemoveFromViewport();
+	else SelectionEditorWidget->RemoveFromParent();
 	SelectionEditorWidget->Destruct();
 	SelectionEditorWidget = nullptr;
 }

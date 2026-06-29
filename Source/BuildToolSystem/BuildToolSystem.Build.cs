@@ -2,13 +2,16 @@ using UnrealBuildTool;
 
 public class BuildToolSystem : ModuleRules {
     public BuildToolSystem(ReadOnlyTargetRules target) : base(target) {
-        PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
+        PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 
-        PublicDependencyModuleNames.AddRange(new string[] {
+        CppCompileWarningSettings.UnreachableCodeWarningLevel = WarningLevel.Warning;
+        CppCompileWarningSettings.ImplicitIntConversionWarningLevel = WarningLevel.Warning;
+
+        PublicDependencyModuleNames.AddRange([
             "Core",
-        });
+        ]);
 
-        PrivateDependencyModuleNames.AddRange(new string[] {
+        PrivateDependencyModuleNames.AddRange([
             "CoreUObject", "Engine",
             "Slate", "SlateCore", "UMG",
             "InputCore",
@@ -16,6 +19,6 @@ public class BuildToolSystem : ModuleRules {
 
             "BlueprintUtilities",
             "CoreGameUI",
-        });
+        ]);
     }
 }
