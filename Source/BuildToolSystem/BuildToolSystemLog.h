@@ -6,6 +6,6 @@ DECLARE_LOG_CATEGORY_EXTERN(LogToolSystem, Log, Verbose);
 
 // define custom categories that can be disabled to prevent unnecessary log spamming and improved performance
 
-#define RAYCAST_DEBUG ENABLE_DRAW_DEBUG && 1
+#define RAYCAST_DEBUG ENABLE_DRAW_DEBUG && 0
 
-#define SELECTION_DEBUG ENABLE_DRAW_DEBUG && 1
+#define SELECTION_DEBUG ENABLE_DRAW_DEBUG && 0
